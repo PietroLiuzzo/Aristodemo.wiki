@@ -3,6 +3,7 @@ Welcome to the Aristodemo wiki!
 These are work in progress note for this project, things to look into and to do. 
 
 [Project Structure](structure)
+[Markup](markup)
 
 * bibliografia da zotero. GLI HANDLE DI BIBLATEX SONO TUTTI ANDATI PERDUTI NELL'IMPORTAZIONE IN ZOTERO.
   * trasformare in ptr i riferimenti nel testo e specificare il codice che richiama la bibliografia in Zotero per stampare bibliografia.html e per rendere i ptr nel testo
