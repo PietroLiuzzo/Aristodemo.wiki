@@ -5,6 +5,7 @@ I started working with the Carousel team from bootstrap
 * the featurettes are used for sections
 * the translation and the text are displayed in tabs
 * pb are insterted with links to the pages as a temporary solution before having real allignment with the manuscript via IIIF
+WIKIMEDIA COMMONS is now IIIF compliant
 
 TO DO
 * punctuation should disappear on a click Jquery? css?
