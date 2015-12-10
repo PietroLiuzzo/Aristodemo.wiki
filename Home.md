@@ -1,8 +1,8 @@
 Welcome to the Aristodemo wiki!
 
-this are work in progress note for this project, things to look into and to do. 
+These are work in progress note for this project, things to look into and to do. 
 
-* to display I use XSLTs which are offline and bootstrap.
+* to display I use XSLTs which are offline and bootstrap carusel theme modified. [Notes on how to display](display)
 *importing epidoc xslt this should handle subtypes of divs, but I am not sure whether it looks at the p instead of at the paragraphs.       
 * lb are nor meaningful i think but the apparatus notes need to be connected one way or the other (@ref and @xmlid?) then I need to transform also the @ref in xml:id in the apparatus in backlinks if boilerplate does not do it.                        
 * print div dot p numbers before each section and paragraph     
