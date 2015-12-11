@@ -2,8 +2,14 @@ Welcome to the Aristodemo wiki!
 
 These are work in progress note for this project, things to look into and to do. 
 
-[Project Structure](structure)
-[Markup](markup)
+* [Project Structure](structure)
+* [Markup](markup)
+
+* things in use now, which will require updating the resources needed and where they point in the template transformation
+  * bootstrap
+  * openseadragon
+  * modified EpiDoc sample xslt
+
 
 * bibliografia da zotero. GLI HANDLE DI BIBLATEX SONO TUTTI ANDATI PERDUTI NELL'IMPORTAZIONE IN ZOTERO.
   * trasformare in ptr i riferimenti nel testo e specificare il codice che richiama la bibliografia in Zotero per stampare bibliografia.html e per rendere i ptr nel testo
