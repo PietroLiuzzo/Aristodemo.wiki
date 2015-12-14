@@ -29,4 +29,4 @@ These are work in progress note for this project, things to look into and to do.
 *  each div type section or at each pb there should be a row in the html (if html is needed)    
 *      distinguish render or @source and @resp in Apparatus    
 * order readings in alphabetical order, but give priority to #P
-
+* change ids for text parts to CTS URNS in all parts
